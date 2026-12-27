@@ -1,0 +1,6 @@
+inputs/
+new_runs/
+repos/
+smartbugs-curated/
+__pycache__/
+.env

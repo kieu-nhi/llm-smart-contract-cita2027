@@ -1,0 +1,8 @@
+category,n,Gemini 3.1 Pro,Gemini 3.1 Flash-Lite,GPT-4.1,GPT-4.1-mini,GPT-4o-mini
+reentrancy,3,0.444,0.333,0.0,0.222,0.222
+access_control,10,0.7,0.5,0.133,0.3,0.133
+arithmetic,9,0.407,0.333,0.111,0.037,0.0
+unchecked_low_level_calls,3,0.111,0.0,0.111,0.0,0.0
+denial_of_service,7,0.476,0.095,0.0,0.0,0.0
+front_running,5,0.133,0.2,0.0,0.0,0.0
+time_manipulation,3,0.0,0.0,0.0,0.222,0.0

@@ -1,0 +1,9 @@
+id,annotator_1,annotator_2,agree,final_category
+B002,arithmetic,arithmetic,1,arithmetic
+B003,access_control,access_control,1,access_control
+B013,time_manipulation,time_manipulation,1,time_manipulation
+B017,denial_of_service,denial_of_service,1,denial_of_service
+B023,front_running,front_running,1,front_running
+B025,unchecked_low_level_calls,unchecked_low_level_calls,1,unchecked_low_level_calls
+B029,reentrancy,front_running,0,reentrancy
+B040,arithmetic,arithmetic,1,arithmetic

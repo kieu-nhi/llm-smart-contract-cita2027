@@ -1,0 +1,13 @@
+set,system_1,system_2,b_only_1,c_only_2,p_exact,p_holm
+A,Gemini 3.1 Pro,Gemini 3.1 Flash-Lite,2,3,1.0,1.0
+A,Gemini 3.1 Pro,GPT-4.1-mini,14,4,0.0309,0.1544
+A,Gemini 3.1 Pro,GPT-4.1,9,4,0.2668,1.0
+A,GPT-4.1-mini,GPT-4.1,5,10,0.3018,1.0
+A,GPT-4.1,GPT-4o-mini,22,2,0.0,0.0002
+A,Gemini 3.1 Pro,GPT-4o-mini,29,4,0.0,0.0001
+A,Gemini 3.1 Pro,Slither,35,4,0.0,0.0
+A,Gemini 3.1 Pro,Mythril,33,6,0.0,0.0001
+A,Slither,Mythril,20,24,0.6516,1.0
+B,Gemini 3.1 Pro,Gemini 3.1 Flash-Lite,8,4,0.3877,0.3877
+B,Gemini 3.1 Pro,GPT-4.1-mini,13,2,0.0074,0.0148
+B,Gemini 3.1 Pro,GPT-4.1,14,1,0.001,0.0029

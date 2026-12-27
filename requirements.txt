@@ -1,0 +1,7 @@
+# needed for src/analyse.py
+numpy
+scipy
+matplotlib
+# only needed to query the models again (src/run_llm.py)
+google-genai
+openai
