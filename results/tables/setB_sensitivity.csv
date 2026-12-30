@@ -1,18 +1,30 @@
 check,model,n,value,ci_low,ci_high
+"recall, findings alone in their file",Gemini 3.1 Pro,25,0.48,,
+"precision, warning may match any label of its file",Gemini 3.1 Pro,40,0.52,,
+"recall, findings alone in their file",Gemini 3.1 Flash-Lite,25,0.267,,
+"precision, warning may match any label of its file",Gemini 3.1 Flash-Lite,40,0.365,,
+"recall, findings alone in their file",GPT-4.1,25,0.067,,
+"precision, warning may match any label of its file",GPT-4.1,40,0.487,,
+"recall, findings alone in their file",GPT-4.1-mini,25,0.133,,
+"precision, warning may match any label of its file",GPT-4.1-mini,40,0.367,,
+"recall, findings alone in their file",GPT-4o-mini,25,0.053,,
+"precision, warning may match any label of its file",GPT-4o-mini,40,0.73,,
 "gap, resampling files",Gemini 3.1 Pro,32,-0.488,-0.627,-0.341
 "gap, resampling repositories",Gemini 3.1 Pro,16,-0.488,-0.646,-0.317
+"gap, findings alone in their file, resampling repositories",Gemini 3.1 Pro,14,-0.384,-0.57,-0.19
 "recall, Set A, 100-299 lines",Gemini 3.1 Pro,21,0.984,,
 "recall, Set A, 300 lines or more",Gemini 3.1 Pro,9,1.0,,
 "recall, Set B, 100-299 lines",Gemini 3.1 Pro,10,0.5,,
 "recall, Set B, 300 lines or more",Gemini 3.1 Pro,29,0.391,,
-"recall, 16 files analysed by Slither",Gemini 3.1 Pro,16,0.417,,
+"recall, 16 findings whose files Slither analysed",Gemini 3.1 Pro,16,0.417,,
 "gap, resampling files",Gemini 3.1 Flash-Lite,32,-0.614,-0.736,-0.486
 "gap, resampling repositories",Gemini 3.1 Flash-Lite,16,-0.614,-0.73,-0.483
+"gap, findings alone in their file, resampling repositories",Gemini 3.1 Flash-Lite,14,-0.588,-0.736,-0.446
 "recall, Set A, 100-299 lines",Gemini 3.1 Flash-Lite,21,1.0,,
 "recall, Set A, 300 lines or more",Gemini 3.1 Flash-Lite,9,0.963,,
 "recall, Set B, 100-299 lines",Gemini 3.1 Flash-Lite,10,0.267,,
 "recall, Set B, 300 lines or more",Gemini 3.1 Flash-Lite,29,0.253,,
-"recall, 16 files analysed by Slither",Gemini 3.1 Flash-Lite,16,0.375,,
+"recall, 16 findings whose files Slither analysed",Gemini 3.1 Flash-Lite,16,0.375,,
 "recall, B012 as denial_of_service",Gemini 3.1 Pro,40,0.408,0.283,0.533
 "F1, B012 as denial_of_service",Gemini 3.1 Pro,40,0.421,0.293,0.54
 "line recall, B012 as denial_of_service",Gemini 3.1 Pro,40,0.3,0.175,0.425

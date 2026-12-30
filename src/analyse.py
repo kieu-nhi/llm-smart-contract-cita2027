@@ -171,7 +171,7 @@ def figures(per, gap):
         a.text(1.05, i, f"{g:+.2f} [{lo:+.2f}, {hi:+.2f}]".replace("-", "−"), va="center", fontsize=7.5)
     a.axhline(len(gap) - 1.5, color="#999", lw=.7, ls=":")
     a.grid(axis="x", color="#eee"); a.set_axisbelow(True); a.spines[["top", "right"]].set_visible(False)
-    a.set_yticks(range(len(gap)), [r[0] + (f" ({r[1]} contracts)" if r[0] == "Slither" else " †" if "GPT" in r[0] else "") for r in gap], fontsize=8)
+    a.set_yticks(range(len(gap)), [r[0] + (f" ({r[1]} findings)" if r[0] == "Slither" else " †" if "GPT" in r[0] else "") for r in gap], fontsize=8)
     a.set_ylim(len(gap) - .4, -.6); a.set_xlim(0, 1); a.set_xlabel("Contract-level recall", fontsize=8)
     a.text(1.05, -.95, "Gap [95% CI]", fontsize=7.5, fontweight="bold")
     a.scatter([], [], s=34, facecolor="white", edgecolor="#444", lw=1.4, label="Expected from Set A")

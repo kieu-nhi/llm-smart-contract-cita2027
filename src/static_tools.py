@@ -46,6 +46,8 @@ def score(set_name, tool):
     found = load(set_name, tool)
     if set_name == "B":                      # Set B: only the files the tool could analyse
         lab = {i: v for i, v in lab.items() if i in found}
+    else:                                    # Set A: warnings on contracts outside the 140 scored ones do not count
+        found = {i: v for i, v in found.items() if i in lab}
     hits, n, tpc, tpl = {}, 0, 0, 0
     for i, fs in found.items():
         for c, ls in fs:
